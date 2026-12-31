@@ -1,4 +1,4 @@
-// Frostline Curling entry: copies game/ and screenshots/ to output and writes dossier.json via kit buildDossier.
+// Frostline Curling entrypoint: hand in the game/ folder and screenshots/ as the dossier.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
